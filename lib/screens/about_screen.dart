@@ -90,10 +90,7 @@ class AboutScreen extends StatelessWidget {
       label: 'Daftar Referensi',
       value: 'public-apis/public-apis (Transportation)',
     ),
-    _ApiInfo(
-      label: 'Cakupan Data',
-      value: 'Bandara di Indonesia berkode IATA',
-    ),
+    _ApiInfo(label: 'Cakupan Data', value: 'Bandara di Indonesia berkode IATA'),
     _ApiInfo(label: 'Autentikasi', value: 'Publik (tanpa API key)'),
     _ApiInfo(
       label: 'Sumber Foto',
@@ -241,11 +238,7 @@ class _BoardingPass extends StatelessWidget {
                     city: 'Soekarno-Hatta',
                     alignEnd: false,
                   ),
-                  _RouteEnd(
-                    code: 'DPS',
-                    city: 'Ngurah Rai',
-                    alignEnd: true,
-                  ),
+                  _RouteEnd(code: 'DPS', city: 'Ngurah Rai', alignEnd: true),
                 ],
               ),
             ],
@@ -273,13 +266,17 @@ class _BoardingPass extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(18, 6, 18, 16),
           decoration: const BoxDecoration(
             color: AppColors.navy,
-            borderRadius: BorderRadius.vertical(bottom: Radius.circular(radius)),
+            borderRadius: BorderRadius.vertical(
+              bottom: Radius.circular(radius),
+            ),
           ),
           child: const Column(
             children: [
               Row(
                 children: [
-                  Expanded(child: _PassField(label: 'Versi', value: '1.0.0')),
+                  Expanded(
+                    child: _PassField(label: 'Versi', value: '1.0.0'),
+                  ),
                   Expanded(
                     child: _PassField(label: 'Dibuat dengan', value: 'Flutter'),
                   ),
@@ -380,13 +377,114 @@ class _BarcodePainter extends CustomPainter {
   const _BarcodePainter();
 
   static const List<double> _bars = [
-    0, 3, 6, 1.5, 10, 4, 17, 1.5, 21, 2.5, 27, 5, 35, 1.5, 39, 3, 45, 1.5,
-    50, 4, 57, 2, 62, 1.5, 66, 5, 74, 2, 79, 3, 85, 1.5, 90, 4, 97, 1.5,
-    101, 2.5, 107, 5, 115, 1.5, 119, 3, 125, 2, 130, 4, 137, 1.5, 141, 3,
-    147, 5, 155, 1.5, 159, 2.5, 164, 4, 171, 1.5, 175, 3, 181, 2, 186, 5,
-    194, 1.5, 198, 4, 205, 2, 210, 3, 216, 1.5, 220, 5, 228, 2, 233, 3,
-    239, 1.5, 243, 4, 250, 2.5, 256, 1.5, 260, 5, 268, 1.5, 272, 3, 278, 2,
-    283, 4, 290, 1.5, 294, 3, 299, 1,
+    0,
+    3,
+    6,
+    1.5,
+    10,
+    4,
+    17,
+    1.5,
+    21,
+    2.5,
+    27,
+    5,
+    35,
+    1.5,
+    39,
+    3,
+    45,
+    1.5,
+    50,
+    4,
+    57,
+    2,
+    62,
+    1.5,
+    66,
+    5,
+    74,
+    2,
+    79,
+    3,
+    85,
+    1.5,
+    90,
+    4,
+    97,
+    1.5,
+    101,
+    2.5,
+    107,
+    5,
+    115,
+    1.5,
+    119,
+    3,
+    125,
+    2,
+    130,
+    4,
+    137,
+    1.5,
+    141,
+    3,
+    147,
+    5,
+    155,
+    1.5,
+    159,
+    2.5,
+    164,
+    4,
+    171,
+    1.5,
+    175,
+    3,
+    181,
+    2,
+    186,
+    5,
+    194,
+    1.5,
+    198,
+    4,
+    205,
+    2,
+    210,
+    3,
+    216,
+    1.5,
+    220,
+    5,
+    228,
+    2,
+    233,
+    3,
+    239,
+    1.5,
+    243,
+    4,
+    250,
+    2.5,
+    256,
+    1.5,
+    260,
+    5,
+    268,
+    1.5,
+    272,
+    3,
+    278,
+    2,
+    283,
+    4,
+    290,
+    1.5,
+    294,
+    3,
+    299,
+    1,
   ];
 
   @override
@@ -419,8 +517,9 @@ class _RouteEnd extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Column(
-      crossAxisAlignment:
-          alignEnd ? CrossAxisAlignment.end : CrossAxisAlignment.start,
+      crossAxisAlignment: alignEnd
+          ? CrossAxisAlignment.end
+          : CrossAxisAlignment.start,
       children: [
         Text(
           code,
@@ -433,10 +532,7 @@ class _RouteEnd extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 2),
-        Text(
-          city,
-          style: const TextStyle(fontSize: 12, color: _passMuted),
-        ),
+        Text(city, style: const TextStyle(fontSize: 12, color: _passMuted)),
       ],
     );
   }
@@ -453,10 +549,7 @@ class _PassField extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(
-          label,
-          style: const TextStyle(fontSize: 11.5, color: _passMuted),
-        ),
+        Text(label, style: const TextStyle(fontSize: 11.5, color: _passMuted)),
         const SizedBox(height: 3),
         Text(
           value,
@@ -481,20 +574,13 @@ class _Notch extends StatelessWidget {
     return Container(
       width: 24,
       height: 24,
-      decoration: const BoxDecoration(
-        color: _pageBg,
-        shape: BoxShape.circle,
-      ),
+      decoration: const BoxDecoration(color: _pageBg, shape: BoxShape.circle),
     );
   }
 }
 
 class _DashedLine extends StatelessWidget {
-  const _DashedLine({
-    required this.color,
-    this.dashWidth = 6,
-    this.gap = 5,
-  });
+  const _DashedLine({required this.color, this.dashWidth = 6, this.gap = 5});
 
   final Color color;
   final double dashWidth;
