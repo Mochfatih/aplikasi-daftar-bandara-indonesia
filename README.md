@@ -1,6 +1,16 @@
-# aplikasi-daftar-bandara-indonesia
+ # aplikasi-daftar-bandara-indonesia
 
 Aplikasi mobile Flutter sederhana untuk mencari dan melihat informasi bandara di Indonesia yang memiliki kode IATA menggunakan API publik.
+
+## Anggota Kelompok
+
+| No | Nama | NIM | Peran |
+| :-: | :--- | :--- | :--- |
+| 1 | Iktiar Ramadani | `230441100053` | Halaman Depan & Tema UI |
+| 2 | Liya Rafikasari | `230441100145` | Integrasi AirportMiles API |
+| 3 | Mahrus Syafi Riandi | `230441100161` | Halaman Daftar & Pencarian |
+| 4 | Syarif Hidayatulla | `230441100155` | Halaman Detail Bandara |
+| 5 | Mochfatih | `240441100152` | Pengujian & Dokumentasi |
 
 ## Fitur Utama
 
